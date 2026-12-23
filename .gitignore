@@ -23,3 +23,16 @@ dist/
 *~
 .idea/
 .vscode/
+
+# Local research environment and artifacts
+/.venv/
+__pycache__/
+*.pt
+/research/weights/
+/research/results/
+/research/data/
+/materials/
+/local/
+/recomputed/
+/camera_originals/
+/clean/

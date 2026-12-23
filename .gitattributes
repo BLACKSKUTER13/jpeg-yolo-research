@@ -1,0 +1,10 @@
+dataset/review.json text eol=lf
+dataset/labels/*.txt text eol=lf
+measurements/**/*.csv text eol=lf
+measurements/*.csv text eol=lf
+measurements/**/*.json text eol=lf
+measurements/*.json text eol=lf
+research/*.py text eol=lf
+*.jpg binary
+*.png binary
+*.pdf binary
