@@ -1,0 +1,15 @@
+﻿model,variant,retained,lost,gained,neither
+yolo11n,original,44,0,0,31
+yolo11n,q95,44,0,0,31
+yolo11n,q75,44,0,0,31
+yolo11n,q50,44,0,2,29
+yolo11n,q30,44,0,2,29
+yolo11n,q15,42,2,4,27
+yolo11n,q05,30,14,0,31
+yolo26n,original,45,1,0,29
+yolo26n,q95,46,0,0,29
+yolo26n,q75,45,1,1,28
+yolo26n,q50,44,2,1,28
+yolo26n,q30,44,2,1,28
+yolo26n,q15,42,4,6,23
+yolo26n,q05,23,23,2,27

@@ -1,0 +1,1 @@
+USER_REVIEWED, split=without46, conf >= 0.25, IoU >= 0.50
