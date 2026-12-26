@@ -1,6 +1,6 @@
 # Как воспроизвести результаты
 
-Все команды выполняются из корня проекта в PowerShell. Эксперимент проведён в Windows x64 с Python 3.12.3, PyTorch 2.10.0+cu126, Ultralytics 8.4.0, OpenCV 4.12.0 и pycocotools 2.0.11. Версии окружения сохранены в [requirements.txt](requirements.txt).
+Все команды выполняются из корня проекта в PowerShell. Эксперимент проведён в Windows x64 с Python 3.12.3, PyTorch 2.10.0+cu126, Ultralytics 8.4.0, OpenCV 4.12.0 и pycocotools 2.0.11. Для кодирования JPEG использована встроенная в OpenCV библиотека libjpeg-turbo 3.1.0 (сборка 3.1.0-70) с субдискретизацией цвета 4:2:0. Версии окружения сохранены в [requirements.txt](requirements.txt).
 
 ## Пересчёт по сохранённым предсказаниям
 
