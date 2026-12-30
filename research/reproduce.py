@@ -21,6 +21,7 @@ def main():
         run("diagnostics", out, out / group, "--split", group)
     run("stability", out, "dataset/splits.csv", out / "report/stability.csv")
     run("class_limits", out / "report")
+    run("compare_source", out, out / "report")
     run("plot_ap", out, out)
     # Different platforms may encode plots differently. Check numeric tables.
     inputs = ROOT / "measurements"
